@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#F8F7F2">
+  <title>MY MONEY ♡</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div>
+      <h1>my money ♡</h1>
+      <p>your little space to manage money</p>
+    </div>
+    <div class="date-label" id="todayDate">
+      YOUR FINANCIAL DIARY
+    </div>
+  </header>
+<section class="section-card" id="loginSection">
+  <h2>Welcome back ♡</h2>
+  <p>Sign in to save your financial diary.</p>
+  <button id="googleLoginButton" onclick="signInWithGoogle()">
+    Continue with Google ♡
+  </button>
+  <p id="loginStatus">You are not logged in.</p>
+</section>
+  <main class="container">
+
+    <section class="welcome">
+      <p class="eyebrow">PERSONAL FINANCE JOURNAL</p>
+      <h2>Welcome to your space ♡</h2>
+      <p>A little progress every day makes a difference.</p>
+    </section>
+
+    <section class="asset-card">
+      <p>Total Assets ♡</p>
+      <h2 id="totalAssets">Rp0</h2>
+      <p>All your wallets and other assets</p>
+      <span class="asset-decoration">୨୧</span>
+    </section>
+
+    <section class="summary">
+      <div class="summary-card income-card">
+        <p>♡ Income</p>
+        <h3 id="totalIncome">Rp0</h3>
+        <span>Money received</span>
+      </div>
+
+      <div class="summary-card expense-card">
+        <p>♡ Expenses</p>
+        <h3 id="totalExpense">Rp0</h3>
+        <span>Money spent</span>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">YOUR MONEY STORAGE</p>
+          <h2>My Wallets ♡</h2>
+        </div>
+      </div>
+      <p id="walletEmpty">No wallets added yet ♡</p>
+    </section>
+
+    <section class="section-card">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">LITTLE THINGS YOU LOVE</p>
+          <h2>My Favorite ♡</h2>
+        </div>
+      </div>
+
+      <div class="idol-card">
+        <div id="favoriteImageArea">
+          <p>Your favorite picture will appear here ♡</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <p class="eyebrow">YOUR DAILY RECORD</p>
+      <h2>Recent Transactions ♡</h2>
+      <p id="transactionEmpty">No transactions yet. Your journey starts here.</p>
+    </section>
+
+    <section class="section-card">
+      <p class="eyebrow">MONTHLY OVERVIEW</p>
+      <h2>Financial Summary ♡</h2>
+      <p>Your monthly financial summary will appear here.</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>made with love ♡ my money</p>
+    <p>your personal financial diary</p>
+  </footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/database.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/transactions.js"></script>
+  <script src="js/app.js"></script>
+
+</body>
+</html>

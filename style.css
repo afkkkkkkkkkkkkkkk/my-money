@@ -1,0 +1,267 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root {
+  --ivory: #F8F7F2;
+  --white: #FFFFFF;
+  --blue: #7895B2;
+  --blue-dark: #526F8C;
+  --blue-light: #E5EDF5;
+  --blue-pale: #F0F4F8;
+  --pink: #D9B8B5;
+  --beige: #EEE7DC;
+  --text: #526F8C;
+  --muted: #98A4AF;
+  --border: #E8E9E8;
+  --shadow: 0 8px 25px rgba(91, 119, 145, 0.08);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--ivory);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+  min-height: 100vh;
+  padding: 30px 6%;
+}
+
+/* HEADER */
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+}
+
+.header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 30px;
+  color: var(--blue-dark);
+  letter-spacing: 1px;
+}
+
+.header p {
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 5px;
+  letter-spacing: 1px;
+}
+
+/* WELCOME */
+
+.welcome {
+  margin-bottom: 25px;
+}
+
+.welcome h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 27px;
+  color: var(--blue-dark);
+  margin-bottom: 8px;
+}
+
+.welcome p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* TOTAL ASSETS */
+
+.asset-card {
+  background: linear-gradient(135deg, #E5EDF5, #D8E4F0);
+  border-radius: 25px;
+  padding: 30px;
+  margin-bottom: 22px;
+  box-shadow: var(--shadow);
+  position: relative;
+  overflow: hidden;
+}
+
+.asset-card::after {
+  content: "♡";
+  position: absolute;
+  right: 30px;
+  top: 5px;
+  font-size: 100px;
+  color: rgba(255,255,255,0.45);
+}
+
+.asset-card h2 {
+  color: var(--blue-dark);
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+
+.asset-card p {
+  color: var(--blue-dark);
+  font-size: 32px;
+  font-weight: 700;
+}
+
+/* SUMMARY */
+
+.summary {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.summary-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 22px;
+  box-shadow: var(--shadow);
+}
+
+.summary-card h3 {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+
+.summary-card p {
+  font-size: 21px;
+  font-weight: 700;
+  color: var(--blue-dark);
+}
+
+/* SECTIONS */
+
+.section-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 25px;
+  margin-bottom: 22px;
+  box-shadow: var(--shadow);
+}
+
+.section-card h2 {
+  font-family: 'Playfair Display', serif;
+  color: var(--blue-dark);
+  font-size: 20px;
+  margin-bottom: 18px;
+}
+
+/* EMPTY STATE */
+
+.section-card p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* BUTTONS */
+
+button {
+  border: none;
+  border-radius: 12px;
+  padding: 11px 18px;
+  background: var(--blue);
+  color: white;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+button:hover {
+  background: var(--blue-dark);
+  transform: translateY(-2px);
+}
+
+/* INPUTS */
+
+input, select, textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: #FAFBFC;
+  color: var(--blue-dark);
+  font-family: 'DM Sans', sans-serif;
+  outline: none;
+  margin-bottom: 12px;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: var(--blue);
+}
+
+/* IDOL / DIARY */
+
+.idol-card {
+  background: var(--blue-pale);
+  border-radius: 22px;
+  padding: 22px;
+  border: 1px dashed #B7C9D9;
+}
+
+.idol-card img {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+  border-radius: 16px;
+  margin-bottom: 15px;
+}
+
+/* FOOTER */
+
+footer {
+  text-align: center;
+  padding: 25px 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  body {
+    padding: 22px 5%;
+  }
+
+  .header h1 {
+    font-size: 25px;
+  }
+
+  .welcome h2 {
+    font-size: 23px;
+  }
+
+  .asset-card {
+    padding: 24px;
+  }
+
+  .asset-card p {
+    font-size: 26px;
+  }
+
+  .summary {
+    gap: 12px;
+  }
+
+  .summary-card {
+    padding: 17px;
+  }
+
+  .summary-card p {
+    font-size: 17px;
+  }
+
+  .section-card {
+    padding: 20px;
+  }
+}
